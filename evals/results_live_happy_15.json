@@ -1,0 +1,444 @@
+{
+ "scenario": "happy",
+ "snr_db": 15.0,
+ "latency_ms": [
+  43,
+  854,
+  1778,
+  2239,
+  1926,
+  963,
+  1183,
+  1253,
+  1420,
+  1653
+ ],
+ "p50": 1336.5,
+ "p95": 2098.1499999999996,
+ "interruptions": 2,
+ "errors": [],
+ "tester_waits": 4,
+ "nudges": 9,
+ "server_latency_events": 10,
+ "tools": [
+  "record_safety",
+  "lookup_policy",
+  "search_policy",
+  "save_draft",
+  "save_draft",
+  "save_draft",
+  "read_back",
+  "register_claim",
+  "book_survey"
+ ],
+ "draft": {
+  "loss_date": "2026-12-02",
+  "loss_time": "18:00",
+  "location": "Malihabad road",
+  "description": "Front collision with a car at Malihabad road.",
+  "damaged_areas": [
+   "headlamp",
+   "front mudguard"
+  ],
+  "licence_status": "valid",
+  "vehicle_use": "personal"
+ },
+ "claim": [
+  {
+   "claim_id": "BM-1DFF7E",
+   "status": "PENDING_ADJUSTER",
+   "final_decision": null
+  }
+ ],
+ "handoffs": [],
+ "heard": [
+  "नहीं। मुझे चोट नहीं लगी है।",
+  "नहीं, मुझे चोट नहीं लगी है।",
+  "Meri gaadi ka number UP 32 XX 1001 hai aur phone ke aakhri char ank 4321 hain.",
+  "Ek baat bataiye. Plastic ke part ka pura paisa milta hai kya?",
+  "Kal shaam 6:00 baje. Malihabad road par ek car ne samne se takkar maar di.",
+  " Meri bike ka headlamp aur aage ka mudguard toot gaya.",
+  "Nahi nahi, ek minute rukiye. Meri baat suniye. Meri bike ka headlamp bhi toota hai.",
+  "Haan, mera license valid hai.",
+  "Main khet se ghar ja raha tha.",
+  "Photo main baad mein bhejunga.",
+  "Haan, sahi hai."
+ ],
+ "server_errors": [],
+ "turns": [
+  [
+   "Customer",
+   "नहीं, मुझे चोट नहीं लगी है।"
+  ],
+  [
+   "Agent",
+   "Namaste. Main Bima Mitra hoon. Kya koi chot lagi hai?"
+  ],
+  [
+   "Customer",
+   "नहीं, मुझे चोट नहीं लगी है।"
+  ],
+  [
+   "Agent",
+   "Chaliye, yeh sunkar achha laga. ...Ab aap mujhe apni gaadi ka number aur registered phone number ke aakhri char ank bataiye."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Gaadi ka number aur phone number ke aakhri char ank bataiye.Gaadi ka number aur registered phone number ke aakhri char ank bataiye.Dhanyavaad Ramesh ji. Ab"
+  ],
+  [
+   "Customer",
+   "एक बात बताइए, plastic के part का पूरा पैसा मिलता है क्या?"
+  ],
+  [
+   "Agent",
+   "aap batayein ki kab, kahan, aur kaise durghatna hui?Clause DEP-1 ke mutabik, plastic parts par depreciation lagta hai. Yeh kitna milega, yeh survey ke baad ek insaan tay karega. Ab aap durghatna ke baare mein batayein."
+  ],
+  [
+   "Customer",
+   "कल शाम छह बजे मलिहाबाद रोड पर एक कार ने सामने से टक्कर मार दी। मेरी bike का headlamp और आगे का mudguard टूट गया।"
+  ],
+  [
+   "Customer",
+   "Nahi nahi, ek minute rukiye. Meri baat suniye, meri bike ka headlamp bhi toota hai."
+  ],
+  [
+   "Agent",
+   "Durghatna kab, kahan aur kaise hui?Us waqt gaadi ka upyog kis purpose ke liye ho raha tha?Us waqt gaadi ka upyog kis purpose ...Main samajh gaya. Headlamp tootne ki baat noted hai. Ab yeh batayein, us waqt gaadi ka upyog kis purpose ke liye ho raha tha?"
+  ],
+  [
+   "Customer",
+   "हाँ, मेरा licence valid है।"
+  ],
+  [
+   "Agent",
+   "Thik hai. Ab yeh bataiye, jab durghatna hui, tab aap kahan ja rahe the?"
+  ],
+  [
+   "Customer",
+   "मैं खेत से घर जा रहा था।"
+  ],
+  [
+   "Agent",
+   "Durghatna ke waqt aap kahan ja rahe the?Ab aap gaadi ke aage ka hissa, damage wala hissa, aur number plate ki photo dikhaiye."
+  ],
+  [
+   "Customer",
+   "फ़ोटो मैं बाद में भेजूँगा।"
+  ],
+  [
+   "Agent",
+   "Gaadi ke aage ka hissa, damage wala hissa, aur number plate ki photo dikhaiye.Sunye: 2 December 2026 ko sham 6 baje Malihabad road par car se takkar hui. Headlamp aur front mudguard toote hain. License valid hai aur personal trip thi. Kya yeh sab sahi hai? Haan ya nahi boliye."
+  ],
+  [
+   "Customer",
+   "हाँ, सही है।"
+  ],
+  [
+   "Agent",
+   "Aapka claim register ho gaya hai. Reference number BM hyphen ek DFFF sat-ae hai. Surveyor kal subah gyarah baje aayenge."
+  ]
+ ],
+ "trace": [
+  [
+   36.7,
+   "audio>"
+  ],
+  [
+   37.4,
+   "SPEAK नहीं, मुझे चोट नहीं लगी ह"
+  ],
+  [
+   40.2,
+   "turn_complete"
+  ],
+  [
+   45.1,
+   "heard:नहीं। मुझे चोट नहीं लगी है।"
+  ],
+  [
+   45.5,
+   "tool:record_safety"
+  ],
+  [
+   45.5,
+   "turn_complete"
+  ],
+  [
+   45.9,
+   "audio>"
+  ],
+  [
+   46.3,
+   "SPEAK नहीं, मुझे चोट नहीं लगी ह"
+  ],
+  [
+   47.6,
+   "interrupted"
+  ],
+  [
+   47.6,
+   "turn_complete"
+  ],
+  [
+   49.3,
+   "heard:नहीं, मुझे चोट नहीं लगी है।"
+  ],
+  [
+   49.3,
+   "audio>"
+  ],
+  [
+   54.1,
+   "turn_complete"
+  ],
+  [
+   64.2,
+   "audio>"
+  ],
+  [
+   67.5,
+   "turn_complete"
+  ],
+  [
+   77.4,
+   "audio>"
+  ],
+  [
+   81.4,
+   "turn_complete"
+  ],
+  [
+   81.4,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   93.5,
+   "heard:Meri gaadi ka number UP 32 XX "
+  ],
+  [
+   93.8,
+   "tool:lookup_policy"
+  ],
+  [
+   93.8,
+   "turn_complete"
+  ],
+  [
+   94.2,
+   "audio>"
+  ],
+  [
+   98.8,
+   "turn_complete"
+  ],
+  [
+   107.7,
+   "SPEAK एक बात बताइए, plastic के "
+  ],
+  [
+   112.1,
+   "heard:Ek baat bataiye. Plastic ke pa"
+  ],
+  [
+   112.1,
+   "turn_complete"
+  ],
+  [
+   113.0,
+   "tool:search_policy"
+  ],
+  [
+   113.7,
+   "audio>"
+  ],
+  [
+   122.9,
+   "turn_complete"
+  ],
+  [
+   132.9,
+   "audio>"
+  ],
+  [
+   135.4,
+   "turn_complete"
+  ],
+  [
+   136.1,
+   "SPEAK कल शाम छह बजे मलिहाबाद रो"
+  ],
+  [
+   142.0,
+   "heard:Kal shaam 6:00 baje. Malihabad"
+  ],
+  [
+   146.1,
+   "heard: Meri bike ka headlamp aur aag"
+  ],
+  [
+   146.7,
+   "tool:save_draft"
+  ],
+  [
+   146.7,
+   "turn_complete"
+  ],
+  [
+   147.1,
+   "audio>"
+  ],
+  [
+   150.1,
+   "turn_complete"
+  ],
+  [
+   159.9,
+   "audio>"
+  ],
+  [
+   161.2,
+   "interrupted"
+  ],
+  [
+   161.3,
+   "turn_complete"
+  ],
+  [
+   167.4,
+   "heard:Nahi nahi, ek minute rukiye. M"
+  ],
+  [
+   167.4,
+   "audio>"
+  ],
+  [
+   174.1,
+   "turn_complete"
+  ],
+  [
+   179.0,
+   "SPEAK हाँ, मेरा licence valid ह"
+  ],
+  [
+   181.6,
+   "heard:Haan, mera license valid hai."
+  ],
+  [
+   181.6,
+   "turn_complete"
+  ],
+  [
+   181.7,
+   "tool:save_draft"
+  ],
+  [
+   182.0,
+   "audio>"
+  ],
+  [
+   186.1,
+   "turn_complete"
+  ],
+  [
+   196.1,
+   "audio>"
+  ],
+  [
+   198.5,
+   "turn_complete"
+  ],
+  [
+   199.9,
+   "SPEAK मैं खेत से घर जा रहा था।"
+  ],
+  [
+   202.6,
+   "heard:Main khet se ghar ja raha tha."
+  ],
+  [
+   202.7,
+   "tool:save_draft"
+  ],
+  [
+   202.7,
+   "turn_complete"
+  ],
+  [
+   203.0,
+   "audio>"
+  ],
+  [
+   208.0,
+   "turn_complete"
+  ],
+  [
+   218.0,
+   "audio>"
+  ],
+  [
+   222.8,
+   "turn_complete"
+  ],
+  [
+   224.2,
+   "SPEAK फ़ोटो मैं बाद में भेजूँगा"
+  ],
+  [
+   226.6,
+   "heard:Photo main baad mein bhejunga."
+  ],
+  [
+   226.7,
+   "turn_complete"
+  ],
+  [
+   226.7,
+   "tool:read_back"
+  ],
+  [
+   227.3,
+   "audio>"
+  ],
+  [
+   240.6,
+   "turn_complete"
+  ],
+  [
+   242.0,
+   "SPEAK हाँ, सही है।"
+  ],
+  [
+   243.5,
+   "heard:Haan, sahi hai."
+  ],
+  [
+   243.5,
+   "turn_complete"
+  ],
+  [
+   243.6,
+   "tool:register_claim"
+  ],
+  [
+   244.0,
+   "tool:book_survey"
+  ],
+  [
+   244.0,
+   "turn_complete"
+  ],
+  [
+   244.5,
+   "audio>"
+  ],
+  [
+   253.0,
+   "turn_complete"
+  ]
+ ]
+}

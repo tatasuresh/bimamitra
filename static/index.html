@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B5D4B"><title>Bima Mitra</title>
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<main id="app">
+  <header><img src="/icon.svg" alt="" width="46" height="46"><b>बीमा मित्र</b><span id="net" role="status"></span>
+    <button id="install" hidden>Install</button></header>
+
+  <section id="talk">
+    <h1 id="title">नमस्ते!<br>क्या हुआ?</h1>
+    <p id="hint">Mic dabaiye aur aaram se boliye. Beech mein rok bhi sakte hain.</p>
+    <div id="micwrap"><button id="mic" aria-label="Baat shuru karein">
+      <svg viewBox="0 0 24 24" width="78" fill="none" stroke="#1B2B26" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11.5" rx="3" fill="#1B2B26"/><path d="M5.5 11.5a6.500 6.500 0 0 0 13 0M12 18v3.500M8.500 21.500h7"/></svg>
+    </button></div>
+    <div id="caps" aria-live="polite"><p id="heard"></p><p id="said"></p></div>
+    <div id="clause" hidden></div>
+  </section>
+
+  <section id="card" hidden>
+    <div class="ready"><div id="pct">0%</div><div><b id="readyText"></b><span id="missing"></span></div></div>
+    <dl id="facts"></dl>
+    <button id="yes" hidden>हाँ, सही है</button>
+  </section>
+
+  <section id="done" hidden><b>दर्ज हो गया</b><div id="ref"></div><div id="slot"></div></section>
+
+  <nav>
+    <button id="cam"><svg viewBox="0 0 24 24" width="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h4l2-3h4l2 3h4v13H4Z" stroke-linejoin="round"/><circle cx="12" cy="13" r="4"/></svg>दिखाइए</button>
+    <a id="sos" href="tel:112"><svg viewBox="0 0 24 24" width="28" aria-hidden="true"><path d="M9.500 3h5v6.500H21v5h-6.500V21h-5v-6.500H3v-5h6.500Z" fill="currentColor"/></svg>Chot? 112</a>
+  </nav>
+</main>
+
+<dialog id="camera" aria-label="Photo">
+  <div class="bar"><b>दिखाइए</b><button id="closeCam" aria-label="Band karein">✕</button></div>
+  <div class="view"><video id="video" playsinline muted></video><img id="shot" alt="Liya gaya photo" hidden></div>
+  <p id="coach" role="status">Pehle saamne ka photo lijiye.</p>
+  <div class="kinds" id="kinds"></div>
+  <div class="snap"><button id="snap" aria-label="Photo lijiye"></button><label id="pick" class="pick">Gallery<input id="file" type="file" accept="image/*" capture="environment"></label></div>
+</dialog>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

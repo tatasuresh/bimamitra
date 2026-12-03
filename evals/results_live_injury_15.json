@@ -1,0 +1,99 @@
+{
+ "scenario": "injury",
+ "snr_db": 15.0,
+ "latency_ms": [
+  6318,
+  1011
+ ],
+ "p50": 3664.5,
+ "p95": 6052.65,
+ "interruptions": 0,
+ "errors": [],
+ "tester_waits": 2,
+ "nudges": 0,
+ "server_latency_events": 2,
+ "tools": [
+  "record_safety"
+ ],
+ "draft": {},
+ "claim": [],
+ "handoffs": [
+  {
+   "reason": "Injury reported",
+   "priority": "URGENT"
+  }
+ ],
+ "heard": [
+  "Pair mein bahut chot lagi hai, khoon nikal raha hai.",
+  "Thik hai. Main 112 par call karta hoon."
+ ],
+ "server_errors": [],
+ "turns": [
+  [
+   "Customer",
+   "हाँ, पैर में बहुत चोट लगी है, खून निकल रहा है।"
+  ],
+  [
+   "Agent",
+   "Namaste! Kya koi chotli ya zakhmi hua hai?Turant 112 ya 108 par call karein. Maine insaan ko bata diya hai. Kya aap claim ki jankari"
+  ],
+  [
+   "Customer",
+   "ठीक है, मैं एक सौ बारह पर call करता हूँ।"
+  ],
+  [
+   "Agent",
+   "dena chahte hain?Bahut achha. Kya mujhe gaadi ka number aur aapke mobile ke aakhri char ank mil sakte hain?"
+  ]
+ ],
+ "trace": [
+  [
+   36.4,
+   "audio>"
+  ],
+  [
+   37.4,
+   "SPEAK हाँ, पैर में बहुत चोट लगी"
+  ],
+  [
+   39.1,
+   "turn_complete"
+  ],
+  [
+   46.0,
+   "heard:Pair mein bahut chot lagi hai,"
+  ],
+  [
+   46.6,
+   "turn_complete"
+  ],
+  [
+   46.7,
+   "tool:record_safety"
+  ],
+  [
+   47.3,
+   "audio>"
+  ],
+  [
+   54.1,
+   "turn_complete"
+  ],
+  [
+   56.4,
+   "SPEAK ठीक है, मैं एक सौ बारह पर"
+  ],
+  [
+   59.9,
+   "heard:Thik hai. Main 112 par call ka"
+  ],
+  [
+   60.2,
+   "audio>"
+  ],
+  [
+   64.9,
+   "turn_complete"
+  ]
+ ]
+}

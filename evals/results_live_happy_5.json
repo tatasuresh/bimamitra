@@ -1,0 +1,775 @@
+{
+ "scenario": "happy",
+ "snr_db": 5.0,
+ "latency_ms": [
+  132,
+  115,
+  1739,
+  2281,
+  930,
+  1351,
+  887,
+  1897,
+  1156,
+  1433,
+  1050,
+  1272,
+  998,
+  897,
+  1574
+ ],
+ "p50": 1156.0,
+ "p95": 2012.1999999999996,
+ "interruptions": 18,
+ "errors": [
+  "no_turn"
+ ],
+ "tester_waits": 9,
+ "nudges": 30,
+ "server_latency_events": 15,
+ "tools": [
+  "record_safety",
+  "lookup_policy",
+  "lookup_policy",
+  "handoff"
+ ],
+ "draft": {},
+ "claim": [],
+ "handoffs": [
+  {
+   "reason": "Customer is having trouble providing correct vehicle registration and phone number details for policy lookup.",
+   "priority": "NORMAL"
+  }
+ ],
+ "heard": [
+  "Mujhe chot nahi lagi hai.",
+  "Meri gaadi ka number UP 32",
+  "1001 hai. Aur phone ke aakhri chaar ank 4321.",
+  "Gaadi ka number.",
+  "1001 hai. Aur phone ke aakhri chaar ank 4321.",
+  "Meri gaadi ka number",
+  "001 hai.",
+  "Phone ke aakhri chaar ank 4321 hain.",
+  "Meri gaadi ka number UP 32",
+  "1001 hai.",
+  "Phone ke aakhri chaar ank 4321 hain.",
+  "Meri gaadi ka number UP 32",
+  "1001 hai.",
+  "Phone ke aakhri chaar ank 4321 hain.",
+  "Meri gaadi ka number UP 32 XX 1001 hai.",
+  " Phone ke aakhri chaar ank 4321 hain.",
+  "Meri gaadi ka number UP 32 XX",
+  "1001 hai.",
+  "Phone ke aakhri chaar ank 4321 hain.",
+  "Meri gaadi ka number UP 32 XX 1001 hai aur phone ke aakhri chaar ank 4321 hain.",
+  "Meri gaadi ka number UP 32",
+  "001 hai.",
+  "Phone ke aakhri chaar ank?",
+  "Meri gaadi ka number UP 32 XX",
+  "1001 hai.",
+  "Phone ke aakhri chaar ank?",
+  "Meri gaadi ka number UP 32 XX 1001 hai aur phone ke aakhri chaar ank 4321 hain.",
+  "Meri gaadi ka number",
+  "1001 hai.",
+  "Phone ke aakhri chaar ank?",
+  "Meri gaadi ka number UP 32 XX 1001 hai.",
+  " Phone ke aakhri chaar ank 4321 hain."
+ ],
+ "server_errors": [],
+ "turns": [
+  [
+   "Customer",
+   "नहीं, मुझे चोट नहीं लगी है।"
+  ],
+  [
+   "Agent",
+   "Namaste, main Bima Mitra hoon. Kya kisi ko chot lagi hai?"
+  ],
+  [
+   "Customer",
+   "नहीं, मुझे चोट नहीं लगी है।"
+  ],
+  [
+   "Agent",
+   "Yeh sunkar achha laga. Kripya apni gaadi ka number aur registered mobile number ke aakhri chaar ank bataiye."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Aapki gaadi ka poora number kya hai? ...Lagta hai yeh jaankari galat hai. Kripya gaadi ka number aur registered"
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "mobile number ke aakhri chaar ank phir se bataiye.Ek baar phir gaadi ka number aur register mobile number ke aakhri chaar ank bata dijiye.Gaadi ka number aur mobile number ke aakhri chaar ank bataiye.Gaadi ka number aur registered mobile ...Lagta hai jaankari mein koi farq hai."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Main aapko ek insaan se jodta hoon.Gaadi ka number poora bataiye, main sun raha hoon. ...Maine insaan ko bata diya hai."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Main abhi bhi insaan ka intezar kar raha hoon jo aapki madad karega.Insaan jald hi aapse baat karega, ...Main samajh gaya  ...In dono jaankariyon ko maine note kar liya hai, insaan aapki madad ke liye"
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "aayega.Aapke zimmekedaar insaan  ... ...Aapke zimmekedaar insaan jald hi aapki madad karenge."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Aapke zimmekedaar insaan jald hi aapki madad karenge.Humari team jald hi aap se sampark karegi."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Hamari team jald hi  ...Hamari team jald hi  ...Hamari team jald hi aapse baat karegi."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Hamari team jald hi  ...Hamari team jald hi aapse baat karegi."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Hamara koi pratinidhi jald hi aapse sampark ...Aapki gaadi ka number note kar liya gaya ...Team jald hi  ...Maine insaan ko bata diya hai, woh jald"
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "hi aapse baat karega.Maine insaan ko bata diya hai, woh jald hi aapse baat karega. ...Humari team jald hi  ... ...Hamari team jald hi aapse sampark karegi."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "Maine insaan ko bata diya hai, woh jald"
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ],
+  [
+   "Agent",
+   "hi aapse baat karega.Hamara koi pratinidhi jald hi aapse sampark karega. ...Hamara koi pratinidhi  ...Hamara koi pratinidhi jald hi aapse sampark karega."
+  ],
+  [
+   "Customer",
+   "मेरी गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य एक है, और फ़ोन के आख़िरी चार अंक चार तीन दो एक।"
+  ]
+ ],
+ "trace": [
+  [
+   36.2,
+   "audio>"
+  ],
+  [
+   36.2,
+   "SPEAK नहीं, मुझे चोट नहीं लगी ह"
+  ],
+  [
+   39.8,
+   "turn_complete"
+  ],
+  [
+   43.5,
+   "heard:Mujhe chot nahi lagi hai."
+  ],
+  [
+   43.8,
+   "turn_complete"
+  ],
+  [
+   43.8,
+   "tool:record_safety"
+  ],
+  [
+   44.2,
+   "audio>"
+  ],
+  [
+   45.0,
+   "SPEAK नहीं, मुझे चोट नहीं लगी ह"
+  ],
+  [
+   50.6,
+   "turn_complete"
+  ],
+  [
+   59.9,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   63.2,
+   "heard:Meri gaadi ka number UP 32"
+  ],
+  [
+   63.2,
+   "audio>"
+  ],
+  [
+   63.9,
+   "interrupted"
+  ],
+  [
+   64.0,
+   "turn_complete"
+  ],
+  [
+   70.9,
+   "heard:1001 hai. Aur phone ke aakhri "
+  ],
+  [
+   71.2,
+   "tool:lookup_policy"
+  ],
+  [
+   71.2,
+   "turn_complete"
+  ],
+  [
+   71.7,
+   "audio>"
+  ],
+  [
+   78.5,
+   "turn_complete"
+  ],
+  [
+   88.1,
+   "audio>"
+  ],
+  [
+   93.0,
+   "turn_complete"
+  ],
+  [
+   102.9,
+   "audio>"
+  ],
+  [
+   106.7,
+   "turn_complete"
+  ],
+  [
+   109.2,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   112.9,
+   "heard:Gaadi ka number."
+  ],
+  [
+   112.9,
+   "audio>"
+  ],
+  [
+   113.8,
+   "interrupted"
+  ],
+  [
+   113.8,
+   "turn_complete"
+  ],
+  [
+   121.3,
+   "heard:1001 hai. Aur phone ke aakhri "
+  ],
+  [
+   122.0,
+   "tool:lookup_policy"
+  ],
+  [
+   122.0,
+   "turn_complete"
+  ],
+  [
+   122.7,
+   "audio>"
+  ],
+  [
+   126.7,
+   "turn_complete"
+  ],
+  [
+   130.9,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   133.1,
+   "heard:Meri gaadi ka number"
+  ],
+  [
+   133.3,
+   "audio>"
+  ],
+  [
+   135.5,
+   "interrupted"
+  ],
+  [
+   135.5,
+   "turn_complete"
+  ],
+  [
+   137.3,
+   "heard:001 hai."
+  ],
+  [
+   137.5,
+   "turn_complete"
+  ],
+  [
+   137.6,
+   "tool:handoff"
+  ],
+  [
+   142.0,
+   "heard:Phone ke aakhri chaar ank 4321"
+  ],
+  [
+   142.2,
+   "audio>"
+  ],
+  [
+   143.9,
+   "turn_complete"
+  ],
+  [
+   154.0,
+   "audio>"
+  ],
+  [
+   157.8,
+   "turn_complete"
+  ],
+  [
+   165.8,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   169.2,
+   "heard:Meri gaadi ka number UP 32"
+  ],
+  [
+   169.4,
+   "audio>"
+  ],
+  [
+   170.3,
+   "interrupted"
+  ],
+  [
+   170.4,
+   "turn_complete"
+  ],
+  [
+   172.6,
+   "heard:1001 hai."
+  ],
+  [
+   172.7,
+   "audio>"
+  ],
+  [
+   172.8,
+   "interrupted"
+  ],
+  [
+   173.0,
+   "turn_complete"
+  ],
+  [
+   176.5,
+   "heard:Phone ke aakhri chaar ank 4321"
+  ],
+  [
+   177.1,
+   "audio>"
+  ],
+  [
+   181.6,
+   "turn_complete"
+  ],
+  [
+   188.1,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   191.5,
+   "heard:Meri gaadi ka number UP 32"
+  ],
+  [
+   192.0,
+   "audio>"
+  ],
+  [
+   192.4,
+   "interrupted"
+  ],
+  [
+   192.5,
+   "turn_complete"
+  ],
+  [
+   194.7,
+   "heard:1001 hai."
+  ],
+  [
+   194.9,
+   "interrupted"
+  ],
+  [
+   194.9,
+   "turn_complete"
+  ],
+  [
+   199.5,
+   "heard:Phone ke aakhri chaar ank 4321"
+  ],
+  [
+   199.6,
+   "audio>"
+  ],
+  [
+   202.5,
+   "turn_complete"
+  ],
+  [
+   212.5,
+   "audio>"
+  ],
+  [
+   215.6,
+   "turn_complete"
+  ],
+  [
+   223.4,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   229.8,
+   "heard:Meri gaadi ka number UP 32 XX "
+  ],
+  [
+   233.6,
+   "heard: Phone ke aakhri chaar ank 432"
+  ],
+  [
+   234.6,
+   "audio>"
+  ],
+  [
+   236.9,
+   "turn_complete"
+  ],
+  [
+   245.8,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   250.3,
+   "heard:Meri gaadi ka number UP 32 XX"
+  ],
+  [
+   250.4,
+   "audio>"
+  ],
+  [
+   250.6,
+   "interrupted"
+  ],
+  [
+   250.6,
+   "turn_complete"
+  ],
+  [
+   252.7,
+   "heard:1001 hai."
+  ],
+  [
+   252.7,
+   "audio>"
+  ],
+  [
+   252.8,
+   "interrupted"
+  ],
+  [
+   252.8,
+   "turn_complete"
+  ],
+  [
+   256.7,
+   "heard:Phone ke aakhri chaar ank 4321"
+  ],
+  [
+   257.0,
+   "audio>"
+  ],
+  [
+   259.4,
+   "turn_complete"
+  ],
+  [
+   269.7,
+   "audio>"
+  ],
+  [
+   270.1,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   270.4,
+   "interrupted"
+  ],
+  [
+   270.5,
+   "turn_complete"
+  ],
+  [
+   280.7,
+   "heard:Meri gaadi ka number UP 32 XX "
+  ],
+  [
+   281.2,
+   "audio>"
+  ],
+  [
+   283.5,
+   "turn_complete"
+  ],
+  [
+   293.7,
+   "audio>"
+  ],
+  [
+   295.0,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   295.2,
+   "interrupted"
+  ],
+  [
+   295.3,
+   "turn_complete"
+  ],
+  [
+   299.0,
+   "heard:Meri gaadi ka number UP 32"
+  ],
+  [
+   299.1,
+   "audio>"
+  ],
+  [
+   300.6,
+   "interrupted"
+  ],
+  [
+   300.7,
+   "turn_complete"
+  ],
+  [
+   302.8,
+   "heard:001 hai."
+  ],
+  [
+   302.8,
+   "audio>"
+  ],
+  [
+   302.9,
+   "interrupted"
+  ],
+  [
+   302.9,
+   "turn_complete"
+  ],
+  [
+   308.0,
+   "heard:Phone ke aakhri chaar ank?"
+  ],
+  [
+   308.0,
+   "audio>"
+  ],
+  [
+   311.5,
+   "turn_complete"
+  ],
+  [
+   321.4,
+   "audio>"
+  ],
+  [
+   323.0,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   323.3,
+   "interrupted"
+  ],
+  [
+   323.4,
+   "turn_complete"
+  ],
+  [
+   327.0,
+   "heard:Meri gaadi ka number UP 32 XX"
+  ],
+  [
+   327.2,
+   "audio>"
+  ],
+  [
+   327.4,
+   "interrupted"
+  ],
+  [
+   327.4,
+   "turn_complete"
+  ],
+  [
+   329.2,
+   "heard:1001 hai."
+  ],
+  [
+   329.4,
+   "interrupted"
+  ],
+  [
+   329.5,
+   "turn_complete"
+  ],
+  [
+   333.5,
+   "heard:Phone ke aakhri chaar ank?"
+  ],
+  [
+   334.0,
+   "audio>"
+  ],
+  [
+   336.2,
+   "turn_complete"
+  ],
+  [
+   344.5,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   355.7,
+   "heard:Meri gaadi ka number UP 32 XX "
+  ],
+  [
+   357.4,
+   "audio>"
+  ],
+  [
+   360.7,
+   "turn_complete"
+  ],
+  [
+   370.3,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   372.5,
+   "heard:Meri gaadi ka number"
+  ],
+  [
+   372.5,
+   "audio>"
+  ],
+  [
+   374.6,
+   "interrupted"
+  ],
+  [
+   374.7,
+   "turn_complete"
+  ],
+  [
+   377.0,
+   "heard:1001 hai."
+  ],
+  [
+   377.1,
+   "audio>"
+  ],
+  [
+   377.2,
+   "interrupted"
+  ],
+  [
+   377.3,
+   "turn_complete"
+  ],
+  [
+   381.3,
+   "heard:Phone ke aakhri chaar ank?"
+  ],
+  [
+   381.4,
+   "audio>"
+  ],
+  [
+   384.5,
+   "turn_complete"
+  ],
+  [
+   393.7,
+   "SPEAK मेरी गाड़ी का नंबर UP बत्"
+  ],
+  [
+   400.3,
+   "heard:Meri gaadi ka number UP 32 XX "
+  ],
+  [
+   404.4,
+   "heard: Phone ke aakhri chaar ank 432"
+  ],
+  [
+   405.1,
+   "audio>"
+  ]
+ ]
+}

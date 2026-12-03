@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/checkpoints.db
+data/claims.db
+data/evidence/
+data/uploads/
+data/policy_index.json
+evals/results_*.csv

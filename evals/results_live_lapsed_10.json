@@ -1,0 +1,778 @@
+{
+ "scenario": "lapsed",
+ "snr_db": 10.0,
+ "latency_ms": [
+  14,
+  1495,
+  1326,
+  1129,
+  1491,
+  1048,
+  884,
+  922,
+  793,
+  723,
+  868,
+  5540,
+  680,
+  1378,
+  436,
+  685,
+  1405,
+  1326,
+  1479,
+  1383
+ ],
+ "p50": 1088.5,
+ "p95": 1697.250000000003,
+ "interruptions": 4,
+ "errors": [],
+ "tester_waits": 3,
+ "nudges": 8,
+ "server_latency_events": 20,
+ "tools": [
+  "record_safety",
+  "lookup_policy",
+  "save_draft",
+  "readiness",
+  "save_draft",
+  "save_draft",
+  "save_draft",
+  "handoff",
+  "save_draft",
+  "save_draft",
+  "save_draft",
+  "read_back",
+  "register_claim",
+  "book_survey"
+ ],
+ "draft": {
+  "damaged_areas": [
+   "mirror",
+   "footrest"
+  ],
+  "loss_date": "2026-12-03",
+  "loss_time": "10:00",
+  "location": "Kakori",
+  "description": "Geeli sadak par scooty phisal gayi.",
+  "licence_status": "valid",
+  "vehicle_use": "bazaar"
+ },
+ "claim": [
+  {
+   "claim_id": "BM-7A22E9",
+   "status": "PENDING_ADJUSTER",
+   "final_decision": null
+  }
+ ],
+ "handoffs": [
+  {
+   "reason": "Driver licence aur yatra ka maqsad jaane mein asalarth.",
+   "priority": "NORMAL"
+  }
+ ],
+ "heard": [
+  "Nahi, mujhe chot nahi lagi hai.",
+  "gaadi ka number UP 32 XX 1002",
+  "phone ke aakhri chaar ank 5 6 7 8",
+  "Geeli sadak par scooty phisal gayi.",
+  "Mirror aur footrest toot gaya.",
+  "Aaj ki baat hai.",
+  "Subah 10:00 baje.",
+  "Kakori mein.",
+  "phisal gayi",
+  "phisal gayi",
+  "Scooty phisal gayi.",
+  "Scooty phisal gayi.",
+  "Scooty phisal gayi.",
+  "Scooty phisal gayi.",
+  "Scooty phisal gayi.",
+  "Scooty phisal gayi.",
+  "Scooty phisal gayi.",
+  "phisal gayi",
+  "Driver ka licence valid hai.",
+  "Bazaar ja rahi thi.",
+  "Haan, sahi hai."
+ ],
+ "server_errors": [],
+ "turns": [
+  [
+   "Customer",
+   "नहीं, मुझे चोट नहीं लगी है।"
+  ],
+  [
+   "Agent",
+   "Namaste, main Bima Mitra hoon. Kya koi chot lagi hai?Aapka gaadi number aur registered phone number ke aakhri chaar ank kya hain?"
+  ],
+  [
+   "Customer",
+   "गाड़ी का नंबर UP बत्तीस XX एक शून्य शून्य दो, फ़ोन के आख़िरी चार अंक पाँच छह सात आठ।"
+  ],
+  [
+   "Agent",
+   "Accha sunkar rahat mili. Ab aapka gaadi number aur registered phone ...Dhanyavaad. Ab apne  ...Dhanyavaad Sunita ji. Ab aap batayein ki kya hua tha? Policy"
+  ],
+  [
+   "Customer",
+   "आज सुबह दस बजे काकोरी में गीली सड़क पर scooty फिसल गई। Mirror और footrest टूट गया।"
+  ],
+  [
+   "Agent",
+   "ki tareekh ek insaan check karega.Aap batayein ki kya hua tha?Ekata samajh gaya.  ...Yeh sab kab aur kahan hua tha?"
+  ],
+  [
+   "Customer",
+   "आज की बात है।"
+  ],
+  [
+   "Agent",
+   "Us waqt gaadi kaun chala raha tha aur kya unke paas valid license tha?Us waqt gaadi kaun chala raha tha aur kya unke paas license ...Theek hai. Kya aap time aur jagah bata sakte hain aur yeh bhi ki gaadi kis kaam se le jaayi gayi thi?"
+  ],
+  [
+   "Customer",
+   "सुबह दस बजे।"
+  ],
+  [
+   "Agent",
+   "Dhanyavaad. Ab accident ki jagah aur yatra ka maqsad bataiye."
+  ],
+  [
+   "Customer",
+   "काकोरी में।"
+  ],
+  [
+   "Agent",
+   "Bahut badhiya. Ab yatra ka kya maqsad tha aur kya driver ke paas licence tha?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Samajh gaya. Yatra ka maqsad aur kya driver ke paas valid licence tha?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Yatra ka maqsad aur kya driver ke paas valid licence tha?Driver ke paas licence hai? Aur yatra ka maqsad kya tha?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Theek hai, yatra ka maqsad kya tha aur driver ke paas licence tha?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Yatra ka maqsad kya tha aur driver ke paas licence tha?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Driver ke paas licence hai? Aur yatra ka maqsad kya tha?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Samajh gaya. Kya driver ke paas licence tha? Aur gaadi kis kaam se le jaayi gayi thi?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Kya driver ke paas licence tha aur gaadi kis kaam se le jaayi gayi thi?Kya driver ke paas licence tha aur gaadi kis kaam se le jaayi gayi thi?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Maine insaan ko bata diya hai. Kya aap gaadi ki photos dikha sakte hain?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Kya aap teen photos dikha sakte hain: saamne ki, damage ki, aur number plate ki?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Agar photos nahi hain toh koi baat nahi. Kya hum aage badhein?"
+  ],
+  [
+   "Customer",
+   "Scooty फिसल गई।"
+  ],
+  [
+   "Agent",
+   "Kripya thoda ruken. Ek insaan aapki sahayata karega."
+  ],
+  [
+   "Customer",
+   "हाँ, मेरा licence valid है।"
+  ],
+  [
+   "Agent",
+   "Ek insaan aapki sahayata ke liye jald hi aapse sampark karega.Dhanyavaad. Kya aap yatra ka maqsad bata sakte hain?"
+  ],
+  [
+   "Customer",
+   "बाज़ार जा रही थी।"
+  ],
+  [
+   "Agent",
+   "Sunita ji, detail yeh hai: 3 December 2026 subah 10:00 baje Kakori mein geeli sadak par scooty phisal gayi. Mirror aur footrest toot gaye, driver ka licence valid tha aur aap bazaar ja rahi thin. Kya yeh sab sahi hai?"
+  ],
+  [
+   "Customer",
+   "हाँ, सही है।"
+  ],
+  [
+   "Agent",
+   "Haan ya nahi boliye.Aapka claim register ho gaya hai. Claim ID hai BM-7A22E9. Survey ke liye slot 4 December 2026 subah 11:00 baje ka mila hai."
+  ]
+ ],
+ "trace": [
+  [
+   37.2,
+   "audio>"
+  ],
+  [
+   40.6,
+   "turn_complete"
+  ],
+  [
+   40.6,
+   "tool:record_safety"
+  ],
+  [
+   43.2,
+   "SPEAK नहीं, मुझे चोट नहीं लगी ह"
+  ],
+  [
+   45.4,
+   "turn_complete"
+  ],
+  [
+   47.8,
+   "heard:Nahi, mujhe chot nahi lagi hai"
+  ],
+  [
+   48.2,
+   "audio>"
+  ],
+  [
+   51.3,
+   "SPEAK गाड़ी का नंबर UP बत्तीस X"
+  ],
+  [
+   51.7,
+   "interrupted"
+  ],
+  [
+   51.7,
+   "turn_complete"
+  ],
+  [
+   57.2,
+   "heard:gaadi ka number UP 32 XX 1002"
+  ],
+  [
+   57.2,
+   "audio>"
+  ],
+  [
+   57.4,
+   "interrupted"
+  ],
+  [
+   57.4,
+   "turn_complete"
+  ],
+  [
+   61.7,
+   "heard:phone ke aakhri chaar ank 5 6 "
+  ],
+  [
+   61.7,
+   "turn_complete"
+  ],
+  [
+   61.8,
+   "tool:lookup_policy"
+  ],
+  [
+   62.2,
+   "audio>"
+  ],
+  [
+   68.3,
+   "turn_complete"
+  ],
+  [
+   77.9,
+   "audio>"
+  ],
+  [
+   78.2,
+   "SPEAK आज सुबह दस बजे काकोरी में"
+  ],
+  [
+   79.7,
+   "turn_complete"
+  ],
+  [
+   83.4,
+   "heard:Geeli sadak par scooty phisal "
+  ],
+  [
+   83.4,
+   "audio>"
+  ],
+  [
+   83.4,
+   "interrupted"
+  ],
+  [
+   83.5,
+   "turn_complete"
+  ],
+  [
+   85.8,
+   "heard:Mirror aur footrest toot gaya."
+  ],
+  [
+   85.8,
+   "turn_complete"
+  ],
+  [
+   85.9,
+   "tool:save_draft"
+  ],
+  [
+   85.9,
+   "tool:readiness"
+  ],
+  [
+   86.3,
+   "audio>"
+  ],
+  [
+   88.0,
+   "turn_complete"
+  ],
+  [
+   92.5,
+   "turn_complete"
+  ],
+  [
+   102.4,
+   "audio>"
+  ],
+  [
+   104.5,
+   "SPEAK आज की बात है।"
+  ],
+  [
+   104.8,
+   "interrupted"
+  ],
+  [
+   104.9,
+   "turn_complete"
+  ],
+  [
+   106.2,
+   "heard:Aaj ki baat hai."
+  ],
+  [
+   106.2,
+   "turn_complete"
+  ],
+  [
+   106.3,
+   "tool:save_draft"
+  ],
+  [
+   106.5,
+   "audio>"
+  ],
+  [
+   112.0,
+   "turn_complete"
+  ],
+  [
+   115.5,
+   "SPEAK सुबह दस बजे।"
+  ],
+  [
+   117.5,
+   "heard:Subah 10:00 baje."
+  ],
+  [
+   117.5,
+   "turn_complete"
+  ],
+  [
+   117.6,
+   "tool:save_draft"
+  ],
+  [
+   118.0,
+   "audio>"
+  ],
+  [
+   122.0,
+   "turn_complete"
+  ],
+  [
+   125.4,
+   "SPEAK काकोरी में।"
+  ],
+  [
+   126.9,
+   "heard:Kakori mein."
+  ],
+  [
+   126.9,
+   "turn_complete"
+  ],
+  [
+   126.9,
+   "tool:save_draft"
+  ],
+  [
+   127.2,
+   "audio>"
+  ],
+  [
+   132.1,
+   "turn_complete"
+  ],
+  [
+   135.6,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   137.7,
+   "heard:phisal gayi"
+  ],
+  [
+   137.7,
+   "audio>"
+  ],
+  [
+   142.3,
+   "turn_complete"
+  ],
+  [
+   152.2,
+   "audio>"
+  ],
+  [
+   156.2,
+   "turn_complete"
+  ],
+  [
+   158.6,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   160.7,
+   "heard:phisal gayi"
+  ],
+  [
+   160.7,
+   "audio>"
+  ],
+  [
+   164.0,
+   "turn_complete"
+  ],
+  [
+   167.4,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   169.3,
+   "heard:Scooty phisal gayi."
+  ],
+  [
+   169.3,
+   "audio>"
+  ],
+  [
+   173.4,
+   "turn_complete"
+  ],
+  [
+   176.7,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   178.7,
+   "heard:Scooty phisal gayi."
+  ],
+  [
+   178.7,
+   "audio>"
+  ],
+  [
+   182.0,
+   "turn_complete"
+  ],
+  [
+   185.5,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   187.3,
+   "heard:Scooty phisal gayi."
+  ],
+  [
+   187.4,
+   "audio>"
+  ],
+  [
+   190.9,
+   "turn_complete"
+  ],
+  [
+   194.1,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   200.8,
+   "audio>"
+  ],
+  [
+   205.5,
+   "turn_complete"
+  ],
+  [
+   215.4,
+   "audio>"
+  ],
+  [
+   219.3,
+   "turn_complete"
+  ],
+  [
+   221.8,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   223.6,
+   "heard:Scooty phisal gayi."
+  ],
+  [
+   223.6,
+   "audio>"
+  ],
+  [
+   227.5,
+   "turn_complete"
+  ],
+  [
+   230.8,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   232.6,
+   "heard:Scooty phisal gayi."
+  ],
+  [
+   232.7,
+   "turn_complete"
+  ],
+  [
+   232.8,
+   "tool:handoff"
+  ],
+  [
+   233.3,
+   "audio>"
+  ],
+  [
+   237.5,
+   "turn_complete"
+  ],
+  [
+   241.1,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   242.8,
+   "heard:Scooty phisal gayi."
+  ],
+  [
+   242.8,
+   "audio>"
+  ],
+  [
+   247.3,
+   "turn_complete"
+  ],
+  [
+   250.5,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   252.3,
+   "heard:Scooty phisal gayi."
+  ],
+  [
+   252.4,
+   "audio>"
+  ],
+  [
+   255.9,
+   "turn_complete"
+  ],
+  [
+   259.1,
+   "SPEAK Scooty फिसल गई।"
+  ],
+  [
+   261.0,
+   "heard:phisal gayi"
+  ],
+  [
+   261.1,
+   "tool:save_draft"
+  ],
+  [
+   261.1,
+   "turn_complete"
+  ],
+  [
+   261.7,
+   "audio>"
+  ],
+  [
+   264.8,
+   "turn_complete"
+  ],
+  [
+   274.6,
+   "audio>"
+  ],
+  [
+   278.0,
+   "turn_complete"
+  ],
+  [
+   279.4,
+   "SPEAK हाँ, मेरा licence valid ह"
+  ],
+  [
+   282.4,
+   "heard:Driver ka licence valid hai."
+  ],
+  [
+   282.4,
+   "turn_complete"
+  ],
+  [
+   282.5,
+   "tool:save_draft"
+  ],
+  [
+   282.7,
+   "audio>"
+  ],
+  [
+   285.7,
+   "turn_complete"
+  ],
+  [
+   289.0,
+   "SPEAK बाज़ार जा रही थी।"
+  ],
+  [
+   291.0,
+   "heard:Bazaar ja rahi thi."
+  ],
+  [
+   291.0,
+   "turn_complete"
+  ],
+  [
+   291.1,
+   "tool:save_draft"
+  ],
+  [
+   291.3,
+   "tool:read_back"
+  ],
+  [
+   291.3,
+   "turn_complete"
+  ],
+  [
+   291.8,
+   "audio>"
+  ],
+  [
+   305.6,
+   "turn_complete"
+  ],
+  [
+   306.7,
+   "SPEAK हाँ, सही है।"
+  ],
+  [
+   308.5,
+   "heard:Haan, sahi hai."
+  ],
+  [
+   308.5,
+   "turn_complete"
+  ],
+  [
+   308.6,
+   "tool:register_claim"
+  ],
+  [
+   308.8,
+   "turn_complete"
+  ],
+  [
+   308.8,
+   "tool:book_survey"
+  ],
+  [
+   309.2,
+   "audio>"
+  ],
+  [
+   318.4,
+   "turn_complete"
+  ]
+ ]
+}

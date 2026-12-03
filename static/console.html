@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bima Mitra console</title><link rel="icon" href="/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#EEF4F1;color:#1B2B26;font:16px/1.4 Mukta,"Nirmala UI",sans-serif}
+#app{padding:22px 26px;display:flex;flex-direction:column;gap:16px;min-height:100vh}
+header{display:flex;flex-wrap:wrap;gap:14px;align-items:center}header b{font-size:26px;font-weight:800}.pill{background:#fff;border-radius:12px;padding:7px 14px;font-weight:700}.warn{background:#F4A321}.urgent{background:#A32C20;color:#fff}
+#cols{display:grid;grid-template-columns:230px minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:16px;flex:1;align-items:stretch}@media(max-width:1100px){#cols{grid-template-columns:1fr}}
+.p{background:#fff;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px;max-height:calc(100vh - 110px);overflow:auto;min-width:0}.dark{background:#12211D;color:#fff}h2{margin:0;font-size:20px;font-weight:800;color:#0B5D4B}.dark h2{color:#F8C46B}
+button,input,select,textarea{font:inherit}button{cursor:pointer;min-height:44px;border-radius:14px;border:2px solid #0B5D4B;background:#fff;color:#0B5D4B;font-weight:700;padding:6px 12px}.main{background:#0B5D4B;color:#fff}.bad{border-color:#A32C20;color:#A32C20}
+.call{text-align:left;border-color:transparent;background:#EAF4F0;width:100%}.call.sel{border-color:#0B5D4B}.msg{border-radius:14px;padding:9px 13px;background:#EAF4F0;overflow-wrap:anywhere}.cust{background:#0B5D4B;color:#fff}.sys{background:#FFF0D3}
+.row{border-bottom:1px solid #2F4A43;padding-bottom:8px;overflow-wrap:anywhere}.row small{display:block;color:#9BD3C2}.row .t{float:right;color:#8CA9A0;font-size:13px}
+#ph{display:flex;gap:8px;flex-wrap:wrap}#ph figure{margin:0;width:96px;font-size:13px}#ph img{width:96px;height:72px;object-fit:cover;border-radius:10px;background:#ddd}
+form{display:flex;flex-direction:column;gap:8px}input,select,textarea{border:1px solid #7E968F;border-radius:10px;padding:9px;width:100%}label{font-weight:600;font-size:14px}#err{color:#A32C20;font-weight:700}
+</style></head><body>
+<div id="app"><header><img src="/icon.svg" width="44" height="44" alt=""><b>Adjuster console</b><span id="lat" class="pill">First audio: no data yet</span><span id="need" class="pill warn" hidden></span><span id="err" role="alert"></span></header>
+<form id="login" class="p" style="max-width:380px"><label for="key">Console key</label><input id="key" type="password" autocomplete="off"><button class="main">Open</button></form>
+<div id="cols" hidden>
+ <div class="p"><h2>Calls</h2><div id="calls" style="display:flex;flex-direction:column;gap:8px"></div><h2>Why photos fail</h2><div id="why"></div></div>
+ <div class="p"><h2>Conversation</h2><div id="conv" style="display:flex;flex-direction:column;gap:8px"></div></div>
+ <div class="p dark"><h2>What the agent did</h2><div id="acts" style="display:flex;flex-direction:column;gap:8px"></div></div>
+ <div class="p"><h2>Your decision</h2><div id="facts"></div><div id="ph"></div>
+  <form id="dec" hidden><label for="who">Your name</label><input id="who" required><label for="reason">Reason (the customer hears this)</label><textarea id="reason" rows="2" required></textarea><label for="cl">Policy clause</label><select id="cl"></select><label for="amt">Amount, Rs (approve only)</label><input id="amt" type="number" min="0" step="1"><button class="main" value="APPROVE">Approve</button><button class="bad" value="REJECT">Reject with reason</button></form>
+  <div id="derr" role="alert" style="color:#A32C20;font-weight:700"></div><div id="out"></div></div>
+</div></div>
+<script type="module">
+const $=i=>document.getElementById(i);let key='',sel=null,urls={},clausesSet=false;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const api=async(u,o={})=>{const r=await fetch(u,{...o,headers:{'X-Console-Key':key,...(o.body?{'Content-Type':'application/json'}:{})}});if(!r.ok)throw Error((await r.json().catch(()=>({}))).detail||r.status);return r};
+$('login').onsubmit=async e=>{e.preventDefault();key=$('key').value;try{await list();$('login').hidden=true;$('cols').hidden=false;$('err').textContent='';tick()}catch(x){$('err').textContent=x.message}};
+async function list(){const d=await(await api('/api/console')).json();if(!sel&&d.calls[0])sel=d.calls[0].call_id;
+ $('calls').replaceChildren(...d.calls.map(c=>{const b=el('button','call'+(c.call_id===sel?' sel':''),(c.live?'LIVE  ':'')+(c.claim_id||'Draft '+c.call_id.slice(0,5))+(c.status?' · '+c.status.replace('PENDING_',''):''));b.onclick=()=>{sel=c.call_id;$('out').textContent=$('derr').textContent='';refresh()};return b}));
+ const u=d.handoffs.filter(h=>h.priority==='URGENT').length,n=d.handoffs.length+d.reviews.length;$('need').hidden=!n;$('need').className='pill '+(u?'urgent':'warn');$('need').textContent=`${d.handoffs.length} hand-off, ${d.reviews.length} review`;
+ const h=d.handoffs.find(h=>h.call_id===sel);$('why').textContent=d.photo_problems.map(p=>`${p.problem}: ${p.n}`).join(', ')||'No data yet';return h}
+const short=p=>{const r=p.result||{};if(r.clauses)return r.clauses.map(c=>c.id).join(', ')+' ('+r.mode+')';return Object.entries(r).filter(([k])=>!['say','read_this_aloud','then_ask','note'].includes(k)).map(([k,v])=>k+': '+(typeof v==='object'?JSON.stringify(v):v)).join(', ')};
+async function detail(h){if(!sel)return;const d=await(await api('/api/console/'+sel)).json();const L=d.latency;$('lat').textContent=L.n?`First audio: ${L.last} ms · p50 ${L.p50} · p95 ${L.p95} (n=${L.n})`:'First audio: no data yet';
+ $('conv').replaceChildren(...d.events.filter(e=>['customer','agent','interrupted','photo','error'].includes(e.kind)).map(e=>e.kind==='customer'?el('div','msg cust',e.payload.text):e.kind==='agent'?el('div','msg',e.payload.text):el('div','msg sys',e.kind==='photo'?`Photo ${e.payload.kind}: ${e.payload.usable?'usable':e.payload.problem}`:e.kind==='interrupted'?'Customer interrupted; agent stopped':'Problem: '+(e.payload.type||e.payload.code))));
+ $('acts').replaceChildren(...d.events.filter(e=>e.kind==='tool').map(e=>{const r=el('div','row');r.append(el('span','t',e.ts.slice(11,19)),el('b','',e.payload.name),el('small','',short(e.payload)));return r}));
+ const f=[`Ready: ${d.readiness.percent}%`,...(d.readiness.missing.length?['Missing: '+d.readiness.missing.join(', ')]:[]),...Object.entries(d.draft).map(([k,v])=>k.replace('_',' ')+': '+v)];if(d.claim)f.push('Why a person: '+d.claim.details.reasons.join('; '));
+ $('facts').replaceChildren(...f.map(x=>el('div','',x)));if(h){const b=el('button','', 'Close hand-off: '+h.reason);b.onclick=async()=>{await api(`/api/console/handoffs/${h.id}/close`,{method:'POST'});refresh()};$('facts').append(b)}
+ for(const p of Object.values(d.photos))if(!urls[p.id])urls[p.id]=URL.createObjectURL(await(await api('/api/console/photo/'+p.id)).blob());
+ $('ph').replaceChildren(...Object.entries(d.photos).map(([k,p])=>{const g=el('figure'),i=el('img');i.src=urls[p.id];i.alt=k;g.append(i,el('figcaption','',`${k}: ${p.usable?'usable':p.problem}`));return g}));
+ if(!clausesSet){$('cl').replaceChildren(el('option','',''),...d.clauses.map(c=>el('option','',c)));clausesSet=true}
+ $('dec').hidden=!(d.claim&&d.claim.status.startsWith('PENDING'));if(d.claim?.final_decision){$('out').textContent=`${d.claim.final_decision} by ${d.claim.reviewer}: ${d.claim.details.decision.reason} (${d.claim.details.decision.clause||'no clause'})`;$('dec').dataset.id=''}if(d.claim)$('dec').dataset.id=d.claim.claim_id}
+$('dec').onsubmit=async e=>{e.preventDefault();try{await api(`/api/console/claims/${$('dec').dataset.id}/decide`,{method:'POST',body:JSON.stringify({decision:e.submitter.value,reviewer:$('who').value,reason:$('reason').value,clause:$('cl').value,amount:+$('amt').value||0})});$('derr').textContent='';$('reason').value='';$('amt').value='';refresh()}catch(x){$('derr').textContent=x.message}};
+async function refresh(){try{await detail(await list());$('err').textContent=''}catch(x){$('err').textContent='Console: '+x.message}}
+async function tick(){await refresh();setTimeout(tick,1500)}
+</script></body></html>
