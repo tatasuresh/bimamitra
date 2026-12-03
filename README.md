@@ -4,8 +4,8 @@ Voice-first rural two-wheeler claims. Installable PWA + Gemini Live agent (ADK) 
 
 ## Run on your computer
 1. Install the Google Cloud CLI, then sign in: `gcloud auth application-default login`
-2. Set the project: `gcloud auth application-default set-quota-project project-ef0e4404-1f71-4db8-bbd`
-3. Turn on Vertex AI: `gcloud services enable aiplatform.googleapis.com --project project-ef0e4404-1f71-4db8-bbd`
+2. Set the project: `gcloud auth application-default set-quota-project your-project-id`
+3. Turn on Vertex AI: `gcloud services enable aiplatform.googleapis.com --project your-project-id`
 4. From this folder: `.venv\Scripts\python -m uvicorn app.main:app --port 8090`
 5. Phone app: http://localhost:8090 (add `?new` to start fresh). Console: http://localhost:8090/console (key is in `.env`).
 
@@ -18,7 +18,7 @@ Microphone and camera need https or localhost, so to test on a real phone deploy
 gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com secretmanager.googleapis.com
 gcloud secrets create bimamitra-console-key --data-file=YOUR_KEY_FILE
 gcloud run deploy bimamitra --source . --region asia-south1 --allow-unauthenticated --max-instances 1 --timeout 900 ^
-  --set-env-vars GOOGLE_CLOUD_PROJECT=project-ef0e4404-1f71-4db8-bbd,LIVE_LOCATION=asia-south1,FLASH_LOCATION=global ^
+  --set-env-vars GOOGLE_CLOUD_PROJECT=your-project-id,LIVE_LOCATION=asia-south1,FLASH_LOCATION=global ^
   --set-secrets CONSOLE_KEY=bimamitra-console-key:latest
 ```
 The service account needs Vertex AI User and Secret Manager Secret Accessor.
